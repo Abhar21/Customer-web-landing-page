@@ -16,7 +16,7 @@ export default function CategoryCard({ name, description, imageSrc, imageClass, 
   return (
     <div
       onClick={onClick}
-      className="liquid-glass-card cursor-pointer p-8 rounded-3xl flex flex-col items-start gap-4 min-h-[420px] group"
+      className="liquid-glass-card cursor-pointer p-8 rounded-3xl flex flex-col items-start gap-4 min-h-[420px] w-full max-w-[290px] sm:max-w-none mx-auto flex-shrink-0 snap-start group"
     >
       <div className="flex flex-col gap-2.5 z-10 text-left">
         <h3 className="text-xl font-extrabold text-zinc-900 tracking-tight leading-tight">
@@ -34,7 +34,7 @@ export default function CategoryCard({ name, description, imageSrc, imageClass, 
         <img
           src={imageSrc}
           alt={name}
-          className={`absolute bottom-0 right-0 left-0 mx-auto object-contain z-0 group-hover:scale-105 transition-transform duration-300 ${imageClass || "max-h-[75%] w-[110%]"}`}
+          className={`absolute bottom-[-8px] right-0 left-0 mx-auto z-0 group-hover:scale-105 transition-transform duration-300 ${imageClass || "max-h-[75%] w-[110%] h-auto"}`}
         />
       )}
     </div>

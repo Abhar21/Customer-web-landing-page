@@ -55,9 +55,9 @@ export default function Home() {
   const categoriesList = [
     { name: "Caterers", desc: "Traditional feasts, gourmet multi-cuisine, and luxury dining setups.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/Card 1.svg" },
     { name: "Mehendi", desc: "Elegant bridal designs, traditional patterns, and contemporary art.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 2.png" },
-    { name: "Decorators", desc: "Stunning floral installations, stage lighting & good backdrops.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 4.png", imageClass: "max-h-[65%] w-[150%]" },
+    { name: "Decorators", desc: "Stunning floral installations, stage lighting & good backdrops.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 4.png", imageClass: "max-h-[65%] w-[150%] h-auto" },
     { name: "Makeup", desc: "Top bridal makeup artists, hair-styling, and fashion makeovers.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 3.png" },
-    { name: "Photography", desc: "Candid wedding coverage, professional pre-wedding shoot & cinematic videos.", bg: "bg-zinc-50", border: "border-zinc-200/80" },
+    { name: "Photography", desc: "Candid wedding coverage, professional pre-wedding shoot & cinematic videos.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 5.png" },
     { name: "Private Theatre", desc: "Book private screen suites for birthdays, anniversary movie watch parties.", bg: "bg-zinc-50", border: "border-zinc-200/80" },
     { name: "Venues", desc: "Royal banquets, cozy farmhouses, and modern rooftop celebration spaces.", bg: "bg-zinc-50", border: "border-zinc-200/80" }
   ];
@@ -99,18 +99,30 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative max-w-7xl mx-auto px-6 pt-16 pb-24 text-center">
         {/* Subtitle tag */}
-        <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-extrabold bg-[#FF35E0]/5 border border-[#FF35E0]/20 text-[#FF35E0] mb-6 uppercase tracking-wider">
+        <span className="inline-flex items-center gap-1.5 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-extrabold bg-[#FF35E0]/5 border border-[#FF35E0]/20 text-[#FF35E0] mb-6 uppercase tracking-wider">
           India's 1st Direct Booking Event Platform
         </span>
 
-        <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight text-zinc-900 mb-6">
+        <h1 className="text-3xl sm:text-4xl md:text-6xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight text-zinc-900 mb-6">
           Book Directly<br />
           <span className="text-gradient-primary">Celebrations in Minutes</span>
         </h1>
 
-        <p className="text-base md:text-xl text-zinc-600 max-w-2xl mx-auto mb-12 leading-relaxed">
+        <p className="text-sm sm:text-base md:text-xl text-zinc-650 max-w-2xl mx-auto mb-8 leading-relaxed">
           Discover, choose and book everything you need for your celebration directly from trusted event service providers.
         </p>
+
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-sm sm:max-w-none mx-auto">
+          <button className="w-full sm:w-auto px-8 py-3.5 rounded-full border border-black bg-white text-black font-semibold text-sm hover:bg-zinc-50 transition-all cursor-pointer flex items-center justify-center gap-2">
+            <span>Register as Partner</span>
+            <span className="px-1.5 py-0.5 rounded text-[9px] font-extrabold bg-[#e6f9f0] text-[#00a86b] border border-[#bbf7d0] tracking-wider uppercase leading-none">
+              FREE
+            </span>
+          </button>
+          <button className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-black text-white font-semibold text-sm hover:bg-zinc-800 hover:shadow-lg transition-all cursor-pointer">
+            Book directly
+          </button>
+        </div>
       </section>
 
       {/* Services Grid Section */}
@@ -124,7 +136,7 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <div className="flex overflow-x-auto pb-6 -mr-6 md:mr-0 md:grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 scrollbar-hide snap-x snap-mandatory">
           {categoriesList.map((cat, idx) => (
             <CategoryCard
               key={idx}
@@ -134,6 +146,7 @@ export default function Home() {
               imageClass={cat.imageClass}
             />
           ))}
+          <div className="w-6 flex-shrink-0 md:hidden" />
         </div>
       </section>
 
