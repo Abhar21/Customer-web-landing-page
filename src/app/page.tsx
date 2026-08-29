@@ -52,12 +52,21 @@ const venuesIcon = (
 );
 
 export default function Home() {
-  const categoriesList = [
+  interface CategoryItem {
+    name: string;
+    desc: string;
+    bg: string;
+    border: string;
+    image?: string;
+    imageClass?: string;
+  }
+
+  const categoriesList: CategoryItem[] = [
     { name: "Caterers", desc: "Traditional feasts, gourmet multi-cuisine, and luxury dining setups.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/Card 1.svg" },
     { name: "Mehendi", desc: "Elegant bridal designs, traditional patterns, and contemporary art.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 2.png" },
-    { name: "Decorators", desc: "Stunning floral installations, stage lighting & good backdrops.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 4.png", imageClass: "max-h-[65%] w-[150%] h-auto" },
+    { name: "Decorators", desc: "Stunning floral installations, stage lighting & good backdrops.", bg: "bg-zinc-50", border: "border-zinc-200/80" },
     { name: "Makeup", desc: "Top bridal makeup artists, hair-styling, and fashion makeovers.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 3.png" },
-    { name: "Photography", desc: "Candid wedding coverage, professional pre-wedding shoot & cinematic videos.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 5.png" },
+    { name: "Photography", desc: "Candid wedding coverage, professional pre-wedding shoot & cinematic videos.", bg: "bg-zinc-50", border: "border-zinc-200/80" },
     { name: "Private Theatre", desc: "Book private screen suites for birthdays, anniversary movie watch parties.", bg: "bg-zinc-50", border: "border-zinc-200/80" },
     { name: "Venues", desc: "Royal banquets, cozy farmhouses, and modern rooftop celebration spaces.", bg: "bg-zinc-50", border: "border-zinc-200/80" }
   ];
@@ -97,18 +106,18 @@ export default function Home() {
       </header>
 
       {/* Hero Section */}
-      <section className="relative max-w-7xl mx-auto px-6 pt-16 pb-24 text-center">
+      <section className="relative max-w-7xl mx-auto px-6 pt-16 pb-12 md:pb-24 text-center">
         {/* Subtitle tag */}
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-extrabold bg-[#FF35E0]/5 border border-[#FF35E0]/20 text-[#FF35E0] mb-6 uppercase tracking-wider">
+        <span className="inline-flex items-center gap-1.5 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-extrabold bg-zinc-100/60 border border-zinc-200 text-zinc-500 mb-6 uppercase tracking-wider">
           India's 1st Direct Booking Event Platform
         </span>
 
-        <h1 className="text-3xl sm:text-4xl md:text-6xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight text-zinc-900 mb-6">
-          Book Directly<br />
-          <span className="text-gradient-primary">Celebrations in Minutes</span>
+        <h1 className="flex flex-col gap-3 md:gap-5 text-3xl sm:text-4xl md:text-6xl font-extrabold tracking-tight max-w-4xl mx-auto text-zinc-900 mb-6">
+          <span>Book Directly</span>
+          <span className="text-gradient-primary md:text-7xl">Celebrations in Minutes</span>
         </h1>
 
-        <p className="text-sm sm:text-base md:text-xl text-zinc-650 max-w-2xl mx-auto mb-8 leading-relaxed">
+        <p className="text-xs sm:text-base md:text-xl text-zinc-650 max-w-2xl mx-auto mb-8 leading-relaxed">
           Discover, choose and book everything you need for your celebration directly from trusted event service providers.
         </p>
 
@@ -126,7 +135,7 @@ export default function Home() {
       </section>
 
       {/* Services Grid Section */}
-      <section id="categories" className="max-w-7xl mx-auto px-6 py-20 border-t border-zinc-100 relative">
+      <section id="categories" className="max-w-7xl mx-auto px-6 py-10 md:py-20 border-t border-zinc-100 relative">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-zinc-900 mb-4">
             Discover Verified Event Partners
@@ -153,7 +162,7 @@ export default function Home() {
 
 
       {/* How it Works Timeline */}
-      <section id="how-it-works" className="max-w-7xl mx-auto px-6 py-20 border-t border-zinc-100">
+      <section id="how-it-works" className="max-w-7xl mx-auto px-6 py-10 md:py-20 border-t border-zinc-100">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-zinc-900 mb-4">
             Direct Booking Made Easy
@@ -197,7 +206,7 @@ export default function Home() {
       </section>
 
       {/* FAQ Section */}
-      <section className="max-w-7xl mx-auto px-6 py-20 border-t border-zinc-100">
+      <section className="max-w-7xl mx-auto px-6 py-10 md:py-20 border-t border-zinc-100">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-zinc-900 mb-4">
             Frequently Asked Questions
@@ -211,11 +220,11 @@ export default function Home() {
       </section>
 
       {/* Footer Call-To-Action Banner */}
-      <section className="max-w-6xl mx-auto px-6 py-12 mb-16">
+      <section className="max-w-6xl mx-auto px-6 py-10 md:py-12 mb-16">
         <div className="relative rounded-3xl overflow-hidden glassmorphism p-10 md:p-16 border border-zinc-200/50 text-center flex flex-col items-center gap-6">
           <div className="absolute inset-0 bg-gradient-to-r from-violet-600/5 via-pink-600/5 to-amber-500/5 blur-3xl pointer-events-none" />
           <h2 className="text-3xl md:text-5xl font-extrabold text-zinc-900 leading-tight z-10">
-            Book Your Next <span className="text-gradient-primary">Mooment</span> Direct
+            Book Your Next <span className="text-gradient-primary">Mooment</span> Directly
           </h2>
           <p className="text-zinc-600 text-base md:text-lg max-w-2xl z-10">
             Unlock transparent event budgeting today. Discover, Book directly with India's best event partners.
