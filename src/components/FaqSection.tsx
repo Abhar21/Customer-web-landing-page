@@ -79,7 +79,7 @@ export default function FaqSection() {
             </button>
 
             <div
-              className={`transition-all duration-300 ease-in-out overflow-hidden ${isOpen ? "max-h-60 border-t border-zinc-100" : "max-h-0"
+              className={`transition-all duration-300 ease-in-out overflow-hidden ${isOpen ? "max-h-[500px] border-t border-zinc-100" : "max-h-0"
                 }`}
             >
               <div className="p-6 text-sm md:text-base text-zinc-600 leading-relaxed bg-transparent">
