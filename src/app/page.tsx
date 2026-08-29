@@ -59,16 +59,18 @@ export default function Home() {
     border: string;
     image?: string;
     imageClass?: string;
+    isComingSoon?: boolean;
   }
 
   const categoriesList: CategoryItem[] = [
-    { name: "Caterers", desc: "Traditional feasts, gourmet multi-cuisine, and luxury dining setups.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/Card 1.svg" },
+    { name: "Caterers", desc: "Traditional, gourmet multi-cuisine, & luxury dining setups.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/Card 1.svg" },
     { name: "Mehendi", desc: "Elegant bridal designs, traditional patterns, and contemporary art.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 2.png" },
     { name: "Decorators", desc: "Stunning floral installations, stage lighting & good backdrops.", bg: "bg-zinc-50", border: "border-zinc-200/80" },
     { name: "Makeup", desc: "Top bridal makeup artists, hair-styling, and fashion makeovers.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 3.png" },
     { name: "Photography", desc: "Candid wedding coverage, professional pre-wedding shoot & cinematic videos.", bg: "bg-zinc-50", border: "border-zinc-200/80" },
     { name: "Private Theatre", desc: "Book private screen suites for birthdays, anniversary movie watch parties.", bg: "bg-zinc-50", border: "border-zinc-200/80" },
-    { name: "Venues", desc: "Royal banquets, cozy farmhouses, and modern rooftop celebration spaces.", bg: "bg-zinc-50", border: "border-zinc-200/80" }
+    { name: "Venues", desc: "Royal banquets, cozy farmhouses, and modern rooftop celebration spaces.", bg: "bg-zinc-50", border: "border-zinc-200/80" },
+    { name: "Coming Soon", desc: "More events, more moments, more memories, adding soon.", bg: "bg-zinc-50", border: "border-zinc-200/80", isComingSoon: true }
   ];
 
   return (
@@ -153,6 +155,7 @@ export default function Home() {
               description={cat.desc}
               imageSrc={cat.image}
               imageClass={cat.imageClass}
+              isComingSoon={cat.isComingSoon}
             />
           ))}
           <div className="w-6 flex-shrink-0 md:hidden" />
