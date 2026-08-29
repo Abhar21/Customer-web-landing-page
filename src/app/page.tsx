@@ -224,7 +224,7 @@ export default function Home() {
 
       {/* Footer Call-To-Action Banner */}
       <section className="max-w-6xl mx-auto px-6 py-10 md:py-12 mb-16">
-        <div className="relative rounded-3xl overflow-hidden glassmorphism p-10 md:p-16 border border-zinc-200/50 text-center flex flex-col items-center gap-6">
+        <div className="relative rounded-3xl overflow-hidden glassmorphism px-5 py-10 md:p-16 border border-zinc-200/50 text-center flex flex-col items-center gap-6">
           <div className="absolute inset-0 bg-gradient-to-r from-violet-600/5 via-pink-600/5 to-amber-500/5 blur-3xl pointer-events-none" />
           <h2 className="text-3xl md:text-5xl font-extrabold text-zinc-900 leading-tight z-10">
             Book Your Next <span className="text-gradient-primary">Mooment</span> Directly
@@ -232,11 +232,11 @@ export default function Home() {
           <p className="text-zinc-600 text-base md:text-lg max-w-2xl z-10">
             Unlock transparent event budgeting today. Discover, Book directly with India's best event partners.
           </p>
-          <div className="flex flex-wrap gap-4 justify-center mt-4 z-10">
-            <button className="px-8 py-4 rounded-full text-base font-bold bg-black text-white hover:bg-zinc-800 transition-all cursor-pointer">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center w-full max-w-sm sm:max-w-none mt-4 z-10">
+            <button className="w-full sm:w-auto px-8 py-4 rounded-full text-base font-bold bg-black text-white hover:bg-zinc-800 transition-all cursor-pointer">
               Explore Partners
             </button>
-            <button className="px-8 py-4 rounded-full text-base font-bold border border-zinc-300 text-zinc-700 hover:bg-zinc-50 transition-all cursor-pointer">
+            <button className="w-full sm:w-auto px-8 py-4 rounded-full text-base font-bold border border-zinc-300 text-zinc-700 hover:bg-zinc-50 transition-all cursor-pointer">
               Join as a Vendor
             </button>
           </div>
