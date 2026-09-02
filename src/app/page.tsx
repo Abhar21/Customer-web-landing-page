@@ -1,6 +1,7 @@
 import React from "react";
 import CategoryCard from "@/components/CategoryCard";
 import FaqSection from "@/components/FaqSection";
+import Navbar from "@/components/Navbar";
 
 export const metadata = {
   title: "myMooment | India's 1st Direct Booking Event Platform",
@@ -78,41 +79,18 @@ export default function Home() {
 
 
       {/* Header Navigation */}
-      <header className="sticky top-0 z-50 w-full glassmorphism border-b border-zinc-100">
-        <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <span className="text-2xl tracking-tight text-zinc-900">
-              <span className="font-medium">my</span><span className="font-bold">Mooment</span><span className="text-[#f43f5e] font-extrabold">.</span>
-            </span>
-          </div>
-
-          <nav className="hidden md:flex items-center gap-8">
-            <a href="#categories" className="text-sm font-medium text-zinc-600 hover:text-zinc-900 transition-colors">
-              Categories
-            </a>
-
-            <a href="#how-it-works" className="text-sm font-medium text-zinc-600 hover:text-zinc-900 transition-colors">
-              How it Works
-            </a>
-          </nav>
-
-          <div className="flex items-center gap-4">
-            <button className="hidden sm:inline-flex text-sm font-semibold text-zinc-600 hover:text-zinc-900 transition-colors cursor-pointer">
-              Become a Partner
-            </button>
-            <button className="px-5 py-2.5 rounded-full text-sm font-semibold bg-black text-white hover:bg-zinc-800 hover:shadow-lg transition-all cursor-pointer">
-              Book Directly
-            </button>
-          </div>
-        </div>
-      </header>
+      <Navbar />
 
       {/* Hero Section */}
       <section className="relative max-w-7xl mx-auto px-6 pt-16 pb-12 md:pb-24 text-center">
-        {/* Subtitle tag */}
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-extrabold bg-zinc-100/60 border border-zinc-200 text-zinc-500 mb-6 uppercase tracking-wider">
-          India's 1st Direct Booking Event Platform
-        </span>
+        {/* Subtitle tagline (Image 2 style) */}
+        <div className="inline-flex items-center justify-center gap-3 sm:gap-6 mb-8 sm:mb-10 md:mb-12 max-w-full px-2">
+          <div className="w-4 sm:w-16 h-[1px] bg-zinc-300 flex-shrink-0" />
+          <span className="text-[10px] sm:text-xs font-bold text-zinc-500 uppercase tracking-wider sm:tracking-widest">
+            India's 1st Direct Booking Event Platform
+          </span>
+          <div className="w-4 sm:w-16 h-[1px] bg-zinc-300 flex-shrink-0" />
+        </div>
 
         <h1 className="flex flex-col gap-3 md:gap-5 text-3xl sm:text-4xl md:text-6xl font-extrabold tracking-tight max-w-4xl mx-auto text-zinc-900 mb-6">
           <span>Book Directly</span>
@@ -175,34 +153,34 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 relative">
-          <div className="flex flex-col items-center text-center gap-4 relative">
-            <div className="w-12 h-12 rounded-full bg-violet-600 text-white font-extrabold text-lg flex items-center justify-center shadow-lg shadow-violet-500/20">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 relative">
+          <div className="liquid-glass-card p-8 sm:p-10 rounded-3xl flex flex-col items-center text-center gap-4 relative">
+            <div className="w-12 h-12 rounded-full bg-violet-600 text-white font-extrabold text-lg flex items-center justify-center shadow-lg shadow-violet-500/25">
               1
             </div>
             <h3 className="text-xl font-bold text-zinc-900">Search & Filter</h3>
-            <p className="text-zinc-600 text-sm max-w-xs leading-relaxed">
-              Search for Partners you already know, or discover the best match using filters. Find the right service based on your preferences, explore the available options, and book directly all in minutes.
+            <p className="text-zinc-600 text-sm leading-relaxed">
+              Search for services you already know, or discover the best talent using filters. Find the right option based on your preferences, and book directly in minutes.
             </p>
           </div>
 
-          <div className="flex flex-col items-center text-center gap-4 relative">
-            <div className="w-12 h-12 rounded-full bg-pink-600 text-white font-extrabold text-lg flex items-center justify-center shadow-lg shadow-pink-500/20">
+          <div className="liquid-glass-card p-8 sm:p-10 rounded-3xl flex flex-col items-center text-center gap-4 relative">
+            <div className="w-12 h-12 rounded-full bg-pink-600 text-white font-extrabold text-lg flex items-center justify-center shadow-lg shadow-pink-500/25">
               2
             </div>
             <h3 className="text-xl font-bold text-zinc-900">Customize & Choose</h3>
-            <p className="text-zinc-600 text-sm max-w-xs leading-relaxed">
-              Customize available options directly within the package or service menu. Choose exactly what you need, review the final selection and price, and get everything ready for booking <span className="font-semibold text-zinc-900">without calls or back-and-forth</span>.
+            <p className="text-zinc-600 text-sm leading-relaxed">
+              Customise from wide options directly within the package or service menu. Choose exactly what you need, see the final price, without waiting for sales quotes.
             </p>
           </div>
 
-          <div className="flex flex-col items-center text-center gap-4 relative">
-            <div className="w-12 h-12 rounded-full bg-amber-500 text-white font-extrabold text-lg flex items-center justify-center shadow-lg shadow-amber-500/20">
+          <div className="liquid-glass-card p-8 sm:p-10 rounded-3xl flex flex-col items-center text-center gap-4 relative">
+            <div className="w-12 h-12 rounded-full bg-amber-500 text-white font-extrabold text-lg flex items-center justify-center shadow-lg shadow-amber-500/25">
               3
             </div>
             <h3 className="text-xl font-bold text-zinc-900">Confirm Booking</h3>
-            <p className="text-zinc-600 text-sm max-w-xs leading-relaxed">
-              Review your customized selection, confirm your Booking, and pay securely through trusted third-party payment gateway providers. Once your payment is successfully completed, your Booking is confirmed.
+            <p className="text-zinc-600 text-sm leading-relaxed">
+              Select your customized package, confirm your booking and pay securely through trusted third-party payment gateway providers. Once payment is processed, your booking is confirmed.
             </p>
           </div>
         </div>
@@ -234,10 +212,13 @@ export default function Home() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center w-full max-w-sm sm:max-w-none mt-4 z-10">
             <button className="w-full sm:w-auto px-8 py-4 rounded-full text-base font-bold bg-black text-white hover:bg-zinc-800 transition-all cursor-pointer">
-              Explore Partners
+              Book Directly
             </button>
-            <button className="w-full sm:w-auto px-8 py-4 rounded-full text-base font-bold border border-zinc-300 text-zinc-700 hover:bg-zinc-50 transition-all cursor-pointer">
-              Join as a Vendor
+            <button className="w-full sm:w-auto px-8 py-4 rounded-full text-base font-bold border border-zinc-300 text-zinc-700 hover:bg-zinc-50 transition-all cursor-pointer flex items-center justify-center gap-2">
+              <span>Join as a Partner</span>
+              <span className="px-1.5 py-0.5 rounded text-[9px] font-extrabold bg-[#e6f9f0] text-[#00a86b] border border-[#bbf7d0] tracking-wider uppercase leading-none">
+                FREE
+              </span>
             </button>
           </div>
         </div>
@@ -248,9 +229,11 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-start gap-12 mb-16">
           {/* Left Block */}
           <div className="flex flex-col items-start">
-            <div className="text-2xl tracking-tight text-zinc-900">
-              <span className="font-medium">my</span><span className="font-bold">Mooment</span><span className="text-[#f43f5e] font-extrabold">.</span>
-            </div>
+            <img
+              src="/myMooment Name.png"
+              alt="myMooment"
+              className="h-9 sm:h-10 md:h-12 w-auto object-contain"
+            />
             <h3 className="text-3xl md:text-4xl font-extrabold tracking-tight text-zinc-900 mt-6 max-w-md leading-tight">
               India's 1st direct booking event platform
             </h3>
