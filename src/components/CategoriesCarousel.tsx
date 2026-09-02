@@ -58,7 +58,7 @@ export default function CategoriesCarousel({ categoriesList }: CategoriesCarouse
     <div className="w-full">
       <div
         ref={scrollRef}
-        className="flex overflow-x-auto pb-4 -mx-6 px-6 md:mx-0 md:px-0 md:grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6 scrollbar-hide snap-x snap-mandatory scroll-px-6"
+        className="flex overflow-x-auto md:overflow-visible py-3 -my-3 pb-6 md:py-0 md:my-0 md:pb-0 -mx-6 px-6 md:mx-0 md:px-0 md:grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6 scrollbar-hide snap-x snap-mandatory scroll-px-6"
       >
         {categoriesList.map((cat, idx) => (
           <CategoryCard
