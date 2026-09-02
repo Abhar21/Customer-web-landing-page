@@ -16,7 +16,7 @@ export default function CategoryCard({ name, description, imageSrc, imageClass, 
     return (
       <div
         onClick={onClick}
-        className="liquid-glass-card cursor-pointer p-8 rounded-3xl flex flex-col items-center justify-center text-center gap-4 min-h-[400px] w-full max-w-[290px] sm:max-w-none mx-auto flex-shrink-0 snap-start border-dashed border-zinc-300/80 bg-white/20 hover:bg-white/35 transition-all duration-300 group overflow-hidden relative"
+        className="liquid-glass-card cursor-pointer p-8 rounded-3xl flex flex-col items-center justify-center text-center gap-4 min-h-[400px] w-[82vw] max-w-[310px] md:w-full md:max-w-none flex-shrink-0 snap-center border-dashed border-zinc-300/80 bg-white/20 md:hover:bg-white/35 transition-all duration-300 group overflow-hidden relative"
       >
         {/* Floating background doodle icons (WhatsApp style) - Percentage positioned for even distribution */}
         <svg className="absolute top-[8%] left-[8%] w-8 h-8 text-zinc-900/[0.08] rotate-12 pointer-events-none" fill="currentColor" viewBox="0 0 24 24">
@@ -120,7 +120,7 @@ export default function CategoryCard({ name, description, imageSrc, imageClass, 
   return (
     <div
       onClick={onClick}
-      className="liquid-glass-card cursor-pointer p-8 rounded-3xl flex flex-col items-start gap-4 min-h-[400px] w-full max-w-[290px] sm:max-w-none mx-auto flex-shrink-0 snap-start group"
+      className="liquid-glass-card cursor-pointer p-8 rounded-3xl flex flex-col items-start gap-4 min-h-[400px] w-[82vw] max-w-[310px] md:w-full md:max-w-none flex-shrink-0 snap-center group"
     >
       <div className="flex flex-col gap-2.5 z-10 text-left w-full">
         <div className="flex items-center justify-between gap-2 w-full">
@@ -140,7 +140,7 @@ export default function CategoryCard({ name, description, imageSrc, imageClass, 
         <img
           src={imageSrc}
           alt={name}
-          className={`absolute bottom-[-32px] right-0 left-0 mx-auto z-0 group-hover:scale-105 transition-transform duration-300 ${imageClass || "max-h-[75%] w-[110%] h-auto"}`}
+          className={`absolute bottom-[-32px] right-0 left-0 mx-auto z-0 md:group-hover:scale-105 transition-transform duration-300 ${imageClass || "max-h-[75%] w-[110%] h-auto"}`}
         />
       )}
     </div>

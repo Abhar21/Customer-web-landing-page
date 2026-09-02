@@ -125,7 +125,7 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="flex overflow-x-auto pb-6 -mr-6 md:mr-0 md:grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 scrollbar-hide snap-x snap-mandatory">
+        <div className="flex overflow-x-auto pb-6 -mx-6 px-6 md:mx-0 md:px-0 md:grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6 scrollbar-hide snap-x snap-mandatory scroll-px-6">
           {categoriesList.map((cat, idx) => (
             <CategoryCard
               key={idx}
@@ -136,7 +136,7 @@ export default function Home() {
               isComingSoon={cat.isComingSoon}
             />
           ))}
-          <div className="w-6 flex-shrink-0 md:hidden" />
+          <div className="w-1 flex-shrink-0 md:hidden" />
         </div>
       </section>
 
@@ -232,7 +232,7 @@ export default function Home() {
             <img
               src="/myMooment Name.png"
               alt="myMooment"
-              className="h-9 sm:h-10 md:h-12 w-auto object-contain"
+              className="h-10 sm:h-12 md:h-14 w-auto object-contain"
             />
             <h3 className="text-3xl md:text-4xl font-extrabold tracking-tight text-zinc-900 mt-6 max-w-md leading-tight">
               India's 1st direct booking event platform
