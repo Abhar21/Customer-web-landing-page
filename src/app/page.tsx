@@ -75,7 +75,7 @@ export default function Home() {
   ];
 
   return (
-    <div className="relative min-h-screen bg-gradient-radial-glow">
+    <div className="relative min-h-screen bg-white">
 
 
       {/* Header Navigation */}
