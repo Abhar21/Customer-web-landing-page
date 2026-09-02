@@ -71,7 +71,7 @@ export default function Home() {
     { name: "Makeup", desc: "Top bridal makeup artists, hair-styling, and fashion makeovers.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 3.png" },
     { name: "Photography", desc: "Candid wedding, professional pre-wedding shoot & more", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 5.png", imageClass: "max-h-[80%] w-[120%] scale-[1.04] group-hover:scale-[1.10] origin-bottom bottom-[-26px]" },
     { name: "Private Theatre", desc: "Book private screen suites for birthdays, anniversary movie watch parties.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 6.png", imageClass: "max-h-[90%] w-[136%] scale-[1.16] group-hover:scale-[1.22] origin-bottom bottom-[-18px]" },
-    { name: "Venues", desc: "Royal banquets, cozy farmhouses, and modern rooftop celebration spaces.", bg: "bg-zinc-50", border: "border-zinc-200/80" },
+    { name: "Venues", desc: "Find & book the perfect venue for weddings, parties & celebrations.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 7.png", imageClass: "max-h-[86%] w-[130%] scale-[1.10] group-hover:scale-[1.16] origin-bottom bottom-[-40px]" },
     { name: "Coming Soon", desc: "More events, more moments, more memories, adding soon.", bg: "bg-zinc-50", border: "border-zinc-200/80", isComingSoon: true }
   ];
 
