@@ -67,7 +67,7 @@ export default function Home() {
   const categoriesList: CategoryItem[] = [
     { name: "Caterers", desc: "Traditional, gourmet multi-cuisine, & luxury dining setups.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/Card 1.svg" },
     { name: "Mehendi", desc: "Elegant bridal designs, traditional patterns, and contemporary art.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 2.png" },
-    { name: "Decorators", desc: "Stunning floral installations, stage lighting & good backdrops.", bg: "bg-zinc-50", border: "border-zinc-200/80" },
+    { name: "Decorators", desc: "Stunning floral installations, stage lighting & good backdrops.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 4.png", imageClass: "max-h-[84%] w-[128%] scale-[1.08] group-hover:scale-[1.14] origin-bottom bottom-[-24px]" },
     { name: "Makeup", desc: "Top bridal makeup artists, hair-styling, and fashion makeovers.", bg: "bg-zinc-50", border: "border-zinc-200/80", image: "/cardsimages/card 3.png" },
     { name: "Photography", desc: "Candid wedding coverage, professional pre-wedding shoot & cinematic videos.", bg: "bg-zinc-50", border: "border-zinc-200/80" },
     { name: "Private Theatre", desc: "Book private screen suites for birthdays, anniversary movie watch parties.", bg: "bg-zinc-50", border: "border-zinc-200/80" },

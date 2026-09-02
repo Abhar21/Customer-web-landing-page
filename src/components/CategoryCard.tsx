@@ -140,7 +140,7 @@ export default function CategoryCard({ name, description, imageSrc, imageClass, 
         <img
           src={imageSrc}
           alt={name}
-          className={`absolute bottom-[-32px] right-0 left-0 mx-auto z-0 md:group-hover:scale-105 transition-transform duration-300 ${imageClass || "max-h-[75%] w-[110%] h-auto"}`}
+          className={`absolute bottom-[-32px] right-0 left-0 mx-auto z-0 group-hover:scale-105 transition-transform duration-500 ease-out origin-bottom ${imageClass || "max-h-[75%] w-[110%] h-auto"}`}
         />
       )}
     </div>
