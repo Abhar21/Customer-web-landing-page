@@ -1,5 +1,6 @@
 import React from "react";
 import CategoryCard from "@/components/CategoryCard";
+import CategoriesCarousel from "@/components/CategoriesCarousel";
 import FaqSection from "@/components/FaqSection";
 import Navbar from "@/components/Navbar";
 
@@ -125,19 +126,7 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="flex overflow-x-auto pb-6 -mx-6 px-6 md:mx-0 md:px-0 md:grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6 scrollbar-hide snap-x snap-mandatory scroll-px-6">
-          {categoriesList.map((cat, idx) => (
-            <CategoryCard
-              key={idx}
-              name={cat.name}
-              description={cat.desc}
-              imageSrc={cat.image}
-              imageClass={cat.imageClass}
-              isComingSoon={cat.isComingSoon}
-            />
-          ))}
-          <div className="w-1 flex-shrink-0 md:hidden" />
-        </div>
+        <CategoriesCarousel categoriesList={categoriesList} />
       </section>
 
 
